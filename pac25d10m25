@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>project</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <div class="row">
+            <div class="col-xs-9 col-md-12" style="background-color: darkseagreen;">.col-xs-9</div>
+        </div>
+        <div class="col-lg-6 col-md-12" style="background-color: yellow;">.col-xl-7</div>
+    </div>
+    <div class="col-md-6 col-lg-2" style="background-color: violet;">.col-lg-11</div>
+    </div>
+    <div class="col-lg-4 col-md-3" style="background-color: blue;">.col-sm-6</div>
+    </body>
+</html>
